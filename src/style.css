@@ -1,0 +1,157 @@
+@import url(https://fonts.googleapis.com/css2?family=Space+Mono:wght@100;200;300;400;500;600;700&display=swap);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Space Mono", monospace;
+}
+::placeholder {
+  color: white;
+}
+body {
+  padding: 30px;
+  background-color: #141d2f;
+  color: white;
+}
+
+header {
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 730px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.form {
+  width: 100%;
+  text-align: center;
+}
+
+form {
+  position: relative;
+  text-align: center;
+  background: #1e2a47;
+  display: inline-block;
+  padding-left: 30px;
+  padding-right: 12px;
+  border-radius: 10px;
+
+  div {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+    i {
+      color: #0079ff;
+    }
+  }
+
+  input {
+    border: none;
+    height: 45px;
+    outline: none;
+    color: white;
+    background: transparent;
+    width: 559px;
+  }
+
+  button {
+    padding: 14px 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background: #0079ff;
+    color: white;
+    border-radius: 10px;
+    border: none;
+  }
+}
+
+.userWrapper {
+  margin-top: 20px;
+  padding: 30px 35px 30px 10px;
+  background: #1e2a47;
+  border-radius: 10px;
+  max-width: 730px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: space-between;
+
+  .user-brand {
+    margin-top: 37px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .user-about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #141d2f;
+    padding: 20px 65px 20px 40px;
+    border-radius: 10px;
+    margin-top: 20px;
+
+    div {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+
+  #userName {
+    color: #0079ff;
+  }
+
+  img {
+    border-radius: 50%;
+  }
+
+  .user-data {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+
+    p {
+      color: #c7cad1;
+      max-width: 270px;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    div {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+  }
+}
+
+#isResult {
+  color: red;
+  display: none;
+}
+
+
+
+@media (width: 799px) {
+  body{
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+  
+
+  form {
+    width: 100%;
+
+    input {
+      max-width: 100px;
+    }
+  }
+}

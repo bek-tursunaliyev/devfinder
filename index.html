@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Vite + TS</title>
+  </head>
+  <body>
+    <header>
+      <h2>find developer</h2>
+      <span>LIGHT <i class="far fa-sun"></i></span>
+    </header>
+
+    <!-- search -->
+
+    <div class="form">
+      <form>
+        <div class="form-wrapper">
+          <div>
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+              type="text"
+              value=""
+              id="input"
+              placeholder="Search GitHub username…"
+            />
+            <p id="isResult">No result</p>
+          </div>
+          <button>Search</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- result -->
+
+    <div class="userWrapper" id="userWrapper">
+      <div><img src="" id="avatar" width="150" alt="" /></div>
+      <div>
+        <div class="user-data">
+          <div>
+            <h3 id="name"></h3>
+            <a id="userName" target="_blank"></a>
+            <p id="bio"></p>
+          </div>
+          <p id="created_at"></p>
+        </div>
+        <div class="user-about">
+          <div>
+            <p>Repos</p>
+            <h3 id="public_repos"></h3>
+          </div>
+          <div>
+            <p>Followers</p>
+            <h3 id="followers"></h3>
+          </div>
+          <div>
+            <p>Following</p>
+            <h3 id="following"></h3>
+          </div>
+        </div>
+
+        <div class="user-brand">
+          <p>
+            <i class="fa-solid fa-location-dot" id="locationIcon"></i> <span id="location"></span>
+          </p>
+          <p>
+            <i class="fa-brands fa-twitter" id="twitter"></i>
+            <span id="twitter_username"></span>
+          </p>
+          <p>
+            <i class="fa-solid fa-link"></i>
+            <span id="">https://github.blog </span>
+          </p>
+          <p>
+            <i class="fa-solid fa-city" id="building"></i>
+            <span id="company"></span>
+          </p>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
